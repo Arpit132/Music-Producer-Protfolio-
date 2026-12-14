@@ -8,6 +8,7 @@
 <meta property="og:title" content="Arpit Patel | Music Composer & Producer">
 <meta property="og:description" content="Original music, scores and music videos for brands and creators.">
 <meta name="theme-color" content="#f5a623">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="claude:search" content="Portfolio website of Arpit Patel, a music composer and producer. An amber hero with an interactive sound-wave, a contact strip, a grid of video work, links to channels, services and contact details.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -211,7 +212,8 @@ WORK.forEach(w=>{
   b.addEventListener('click',()=>{
     let el;
     if(w.type==='file'){el=document.createElement('video');el.src=w.src;el.controls=true;el.autoplay=true;el.playsInline=true;}
-    else{el=document.createElement('iframe');el.src='https://www.youtube-nocookie.com/embed/'+w.src+'?autoplay=1&rel=0';
+    else{el=document.createElement('iframe');el.src='https://www.youtube.com/embed/'+w.src+'?autoplay=1&rel=0&playsinline=1';
+      el.referrerPolicy='strict-origin-when-cross-origin';
       el.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';el.allowFullscreen=true;el.title=w.title;}
     t.classList.add('on'); pl.remove(); b.replaceWith(el);
   });
