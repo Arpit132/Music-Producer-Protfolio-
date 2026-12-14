@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arpit Patel | Music Composer & Producer</title>
+<meta name="description" content="Portfolio of Arpit Patel, music composer and producer. Original music, scores for ads and animation, and music videos.">
+<meta property="og:title" content="Arpit Patel | Music Composer & Producer">
+<meta property="og:description" content="Original music, scores and music videos for brands and creators.">
+<meta name="theme-color" content="#f5a623">
+<meta name="claude:search" content="Portfolio website of Arpit Patel, a music composer and producer. An amber hero with an interactive sound-wave, a contact strip, a grid of video work, links to channels, services and contact details.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--amber:#f5a623;--ink:#17140f;--panel:#221e17;--line:#383226;--text:#f4eee3;--muted:#a9a091;
+--display:'Syne',system-ui,sans-serif;--body:'Manrope',system-ui,sans-serif;--r:22px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--text);font:400 1.05rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+
+/* floating nav */
+.nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:20;display:flex;align-items:center;gap:.4rem;padding:.4rem .5rem .4rem 1.1rem;border-radius:999px;background:rgba(23,20,15,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.1);color:var(--text)}
+.nav b{font:800 1rem var(--display);margin-right:.8rem}
+.nav a{text-decoration:none;font-size:.92rem;font-weight:500;padding:.5rem .8rem;border-radius:999px;color:var(--muted);transition:color .2s,background .2s}
+.nav a:hover{color:var(--text);background:rgba(255,255,255,.08)}
+.nav a.cta{background:var(--amber);color:var(--ink);font-weight:700}
+.nav a.cta:hover{background:#ffbd4d;color:var(--ink)}
+
+/* hero */
+.hero{position:relative;background:var(--amber);color:var(--ink);min-height:min(92vh,820px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.hero .wrap{position:relative;z-index:2;padding:9rem 0 11rem}
+h1{font:800 clamp(3.2rem,11vw,9.5rem)/.9 var(--display);letter-spacing:-.04em}
+.hero p{font-size:clamp(1.05rem,2vw,1.35rem);font-weight:500;max-width:36ch;margin-top:1.6rem}
+#wave{position:absolute;left:0;bottom:0;width:100%;height:190px;z-index:1}
+
+/* contact strip */
+.strip{background:var(--panel);border-bottom:1px solid var(--line)}
+.strip .wrap{display:flex;align-items:center;gap:1.1rem;padding-block:1.2rem;flex-wrap:wrap}
+.avatar{width:60px;height:60px;border-radius:50%;background:var(--amber);color:var(--ink);display:grid;place-items:center;font:800 1.3rem var(--display);overflow:hidden;flex:none}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.who strong{display:block;font:800 1.1rem var(--display);line-height:1.2}
+.who span{color:var(--muted);font-size:.93rem}
+.reach{margin-left:auto;display:flex;gap:.6rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.3rem;border-radius:999px;border:1.5px solid var(--line);text-decoration:none;font-weight:600;font-size:.95rem;transition:all .2s}
+.btn:hover{border-color:var(--amber);color:var(--amber)}
+.btn.solid{background:var(--amber);border-color:var(--amber);color:var(--ink)}
+.btn.solid:hover{background:#ffbd4d;color:var(--ink)}
+
+section{padding:clamp(4rem,9vw,7rem) 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:2.5rem;flex-wrap:wrap}
+h2{font:800 clamp(2.2rem,5.5vw,4rem)/1 var(--display);letter-spacing:-.03em}
+.head p{color:var(--muted);max-width:36ch}
+
+/* bento work */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:clamp(190px,21vw,270px);gap:14px}
+.tile{position:relative;border-radius:var(--r);overflow:hidden;background:linear-gradient(150deg,#3b2c10,#201a11);border:1px solid var(--line);grid-column:span 2}
+.tile:nth-child(1){grid-column:span 4;grid-row:span 2}
+.tile:nth-child(4),.tile:nth-child(5){grid-column:span 3}
+.tile button{all:unset;cursor:pointer;position:absolute;inset:0}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.tile:hover img{transform:scale(1.04)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,8,4,.85),rgba(10,8,4,0) 55%);pointer-events:none;transition:opacity .3s}
+.tile.on::after,.tile.on .cap{display:none}
+.cap{position:absolute;left:1.4rem;right:5rem;bottom:1.2rem;z-index:2;pointer-events:none}
+.cap h3{font:800 clamp(1.1rem,1.8vw,1.5rem)/1.15 var(--display)}
+.tile:nth-child(1) .cap h3{font-size:clamp(1.5rem,3vw,2.4rem)}
+.cap p{color:#d8cfbf;font-size:.9rem;margin-top:.2rem}
+.play{position:absolute;right:1.2rem;bottom:1.2rem;z-index:2;width:54px;height:54px;border-radius:50%;background:var(--amber);display:grid;place-items:center;transition:transform .25s}
+.play::after{content:"";border-left:15px solid var(--ink);border-block:9px solid transparent;margin-left:4px}
+.tile:hover .play{transform:scale(1.12)}
+.tile iframe,.tile video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
+.tile .out{position:absolute;top:1rem;right:1rem;z-index:3;font-size:.8rem;font-weight:700;padding:.35rem .8rem;border-radius:999px;background:rgba(23,20,15,.75);backdrop-filter:blur(8px);text-decoration:none}
+.tile .out:hover{background:var(--amber);color:var(--ink)}
+
+/* links */
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.links a{position:relative;padding:1.6rem;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);text-decoration:none;min-height:150px;display:flex;flex-direction:column;justify-content:flex-end;transition:background .25s,border-color .25s,color .25s}
+.links a::before{content:"\2197";position:absolute;top:1.2rem;right:1.4rem;font-size:1.4rem;transition:transform .25s}
+.links a:hover{background:var(--amber);border-color:var(--amber);color:var(--ink)}
+.links a:hover::before{transform:translate(3px,-3px)}
+.links strong{font:800 1.3rem/1.2 var(--display)}
+.links span{color:var(--muted);font-size:.92rem;transition:color .25s}
+.links a:hover span{color:#4a3512}
+
+/* services */
+.svc{border-top:1px solid var(--line)}
+.svc div{display:grid;grid-template-columns:1fr 1.2fr;gap:1.5rem;padding:1.9rem .3rem;border-bottom:1px solid var(--line);transition:padding .25s,background .25s}
+.svc div:hover{padding-left:1.2rem;background:var(--panel)}
+.svc h3{font:800 clamp(1.4rem,3vw,2.2rem)/1.1 var(--display);letter-spacing:-.02em}
+.svc p{color:var(--muted);align-self:center}
+
+/* contact */
+.contact{background:var(--amber);color:var(--ink);border-radius:36px 36px 0 0}
+.contact h2{font-size:clamp(2.6rem,8vw,6.5rem);line-height:.95;max-width:12ch}
+.mail{display:block;font:800 clamp(1.3rem,4vw,2.8rem)/1.1 var(--display);margin:2rem 0 1.5rem;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px;word-break:break-all}
+.contact .btn{border-color:var(--ink);color:var(--ink)}
+.contact .btn:hover{background:var(--ink);color:var(--amber)}
+.contact .btn.solid{background:var(--ink);color:var(--amber)}
+.contact .row{display:flex;gap:.6rem;flex-wrap:wrap}
+footer{background:var(--amber);color:#4a3512;padding:2rem 0;font-size:.9rem}
+
+@media (max-width:760px){
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:190px}
+  .tile,.tile:nth-child(n){grid-column:span 2;grid-row:span 1}
+  .tile:nth-child(1){grid-row:span 2}
+  .svc div{grid-template-columns:1fr;gap:.4rem}
+  .reach{margin-left:0;width:100%}
+  .nav a:not(.cta){display:none}
+  .hero .wrap{padding-bottom:9rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <b>AP</b><a href="#work">Work</a><a href="#links">Listen</a><a href="#services">Services</a><a class="cta" href="#contact">Hire me</a>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Music that moves the picture.</h1>
+    <p>Arpit Patel composes and produces original music for brands, film, animation and creators.</p>
+  </div>
+  <canvas id="wave" aria-hidden="true"></canvas>
+</header>
+
+<div class="strip">
+  <div class="wrap">
+    <div class="avatar"><img src="photo.jpg" alt="Arpit Patel" onerror="this.remove();this.parentNode.textContent='AP'"></div>
+    <div class="who"><strong>Arpit Patel</strong><span>Music Composer / Producer</span></div>
+    <div class="reach">
+      <a class="btn" href="tel:+971559302256">+971 55 930 2256</a>
+      <a class="btn solid" href="mailto:patelarpit132@gmail.com">patelarpit132@gmail.com</a>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section id="work">
+    <div class="wrap">
+      <div class="head"><h2>Selected work</h2><p>Press play on any piece to watch it here.</p></div>
+      <div class="bento" id="bento"></div>
+    </div>
+  </section>
+
+  <section id="links" style="padding-top:0">
+    <div class="wrap">
+      <div class="head"><h2>Listen and follow</h2><p>The full catalogue, channels and profiles.</p></div>
+      <div class="links" id="linkList"></div>
+    </div>
+  </section>
+
+  <section id="services" style="padding-top:0">
+    <div class="wrap">
+      <div class="head"><h2>What I do</h2></div>
+      <div class="svc">
+        <div><h3>Original music</h3><p>Songs and instrumentals, composed, arranged and produced from first idea to final master.</p></div>
+        <div><h3>Scores for video</h3><p>Background music for ads, animation, music videos and short-form content, cut to picture.</p></div>
+        <div><h3>Music videos</h3><p>Concept to final cut, using AI tools for speed while the music stays human-led.</p></div>
+        <div><h3>Artist production</h3><p>Production and release support for independent artists and labels.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" style="padding-bottom:3rem">
+    <div class="wrap">
+      <h2>Let's make something.</h2>
+      <a class="mail" href="mailto:patelarpit132@gmail.com?subject=Project%20enquiry">patelarpit132@gmail.com</a>
+      <div class="row">
+        <a class="btn solid" href="mailto:patelarpit132@gmail.com?subject=Project%20enquiry">Send a brief</a>
+        <a class="btn" href="tel:+971559302256">+971 55 930 2256</a>
+        <a class="btn" href="https://wa.me/971559302256" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">&copy; <span id="yr"></span> Arpit Patel. All rights reserved.</div></footer>
+
+<script>
+/* ===== EDIT YOUR CONTENT HERE ===== */
+const WORK = [
+  { title:"Music Production & Scoring Reel", note:"Selected scores and productions", type:"youtube", src:"https://youtu.be/D_clgvh5pfA", link:"" },
+  { title:"Mercedes: background score", note:"Original score for the Mercedes film", type:"youtube", src:"https://youtu.be/N4CmbtxdPTo", link:"" },
+  { title:"Noon: background score", note:"Original score for the Noon film", type:"youtube", src:"https://youtu.be/PxF14bJ4-tY", link:"" }
+];
+
+const LINKS = [
+  { name:"Short film: background score", desc:"Watch the film", url:"https://youtu.be/L5q4ty_TNvM?si=1D0GmE2m833VQPOZ" },
+  { name:"Ajnabee", desc:"Original song", url:"https://youtu.be/rurO6tSUm_Q" },
+  { name:"Justice", desc:"Listen on Spotify", url:"https://open.spotify.com/track/3khyYzi7uGYI7hEc71UXHy?si=tHWlbAeeSpqaIuGDUffa8g&utm_source=copy-link" }
+];
+/* ===== END OF EDITABLE CONTENT ===== */
+
+const bento=document.getElementById('bento');
+WORK.forEach(w=>{
+  const t=document.createElement('div'); t.className='tile';
+  const b=document.createElement('button'); b.setAttribute('aria-label','Play '+w.title);
+  if(w.type==='youtube'&&!w.src.startsWith('YOUTUBE')){
+    const i=document.createElement('img'); i.loading='lazy'; i.alt=''; i.src='https://i.ytimg.com/vi/'+w.src+'/hqdefault.jpg'; b.appendChild(i);
+  }
+  const cap=document.createElement('div'); cap.className='cap';
+  cap.innerHTML='<h3></h3><p></p>'; cap.querySelector('h3').textContent=w.title; cap.querySelector('p').textContent=w.note;
+  const pl=document.createElement('span'); pl.className='play';
+  t.append(b,cap,pl);
+  if(w.link){const a=document.createElement('a');a.className='out';a.href=w.link;a.target='_blank';a.rel='noopener';a.textContent='Open release';t.appendChild(a);}
+  b.addEventListener('click',()=>{
+    let el;
+    if(w.type==='file'){el=document.createElement('video');el.src=w.src;el.controls=true;el.autoplay=true;el.playsInline=true;}
+    else{el=document.createElement('iframe');el.src='https://www.youtube-nocookie.com/embed/'+w.src+'?autoplay=1&rel=0';
+      el.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';el.allowFullscreen=true;el.title=w.title;}
+    t.classList.add('on'); pl.remove(); b.replaceWith(el);
+  });
+  bento.appendChild(t);
+});
+
+const ll=document.getElementById('linkList');
+LINKS.filter(l=>l.url).forEach(l=>{
+  const a=document.createElement('a');a.href=l.url;a.target='_blank';a.rel='noopener';
+  a.innerHTML='<strong></strong><span></span>';a.querySelector('strong').textContent=l.name;a.querySelector('span').textContent=l.desc;ll.appendChild(a);
+});
+if(!ll.children.length)document.getElementById('links').hidden=true;
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+/* hero sound-wave: bars swell near the cursor */
+(()=>{
+  const c=document.getElementById('wave'),x=c.getContext('2d');
+  const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  let W,H,mx=-999,dpr=Math.min(devicePixelRatio||1,2);
+  const size=()=>{W=c.clientWidth;H=c.clientHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0)};
+  size();addEventListener('resize',size);
+  c.parentNode.addEventListener('pointermove',e=>{mx=e.clientX-c.getBoundingClientRect().left});
+  c.parentNode.addEventListener('pointerleave',()=>mx=-999);
+  const draw=t=>{
+    x.clearRect(0,0,W,H);x.fillStyle='#17140f';
+    const gap=W<600?9:12,bw=gap*.5;
+    for(let px=0;px<W;px+=gap){
+      let v=.35+.25*Math.sin(px*.011+t*.0014)+.2*Math.sin(px*.027-t*.0021)+.1*Math.sin(px*.06+t*.003);
+      const d=Math.abs(px-mx);v+=Math.max(0,1-d/160)*.5;
+      const h=Math.max(4,Math.min(1,v)*H*.9);
+      x.beginPath();x.roundRect(px,H-h,bw,h,bw/2);x.fill();
+    }
+    if(!still)requestAnimationFrame(draw);
+  };
+  requestAnimationFrame(draw);
+})();
+</script>
+</body>
+</html>
