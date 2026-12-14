@@ -32,7 +32,7 @@ a{color:inherit}
 .nav a.cta:hover{background:#ffbd4d;color:var(--ink)}
 
 /* hero */
-.hero{position:relative;background:var(--amber);color:var(--ink);min-height:min(92vh,820px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.hero{position:relative;background:linear-gradient(90deg,rgba(23,20,15,.9) 0%,rgba(23,20,15,.6) 55%,rgba(23,20,15,.3) 100%),url(hero.jpg) center/cover,var(--ink);color:var(--text);min-height:min(92vh,820px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
 .hero .wrap{position:relative;z-index:2;padding:9rem 0 11rem}
 h1{font:800 clamp(3.2rem,11vw,9.5rem)/.9 var(--display);letter-spacing:-.04em}
 .hero p{font-size:clamp(1.05rem,2vw,1.35rem);font-weight:500;max-width:36ch;margin-top:1.6rem}
@@ -238,7 +238,7 @@ document.getElementById('yr').textContent=new Date().getFullYear();
   c.parentNode.addEventListener('pointermove',e=>{mx=e.clientX-c.getBoundingClientRect().left});
   c.parentNode.addEventListener('pointerleave',()=>mx=-999);
   const draw=t=>{
-    x.clearRect(0,0,W,H);x.fillStyle='#17140f';
+    x.clearRect(0,0,W,H);x.fillStyle='#f5a623';
     const gap=W<600?9:12,bw=gap*.5;
     for(let px=0;px<W;px+=gap){
       let v=.35+.25*Math.sin(px*.011+t*.0014)+.2*Math.sin(px*.027-t*.0021)+.1*Math.sin(px*.06+t*.003);
